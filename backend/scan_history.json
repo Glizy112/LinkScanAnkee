@@ -1,0 +1,68 @@
+[
+    {
+        "url": "https://google.com",
+        "risk_score": 5,
+        "severity": "Low",
+        "scan_time": "2026-07-15 10:30:15"
+    },
+    {
+        "url": "https://t.me/Registration_now_1",
+        "risk_score": 50,
+        "severity": "Medium",
+        "scan_time": "2026-07-15 10:35:21"
+    },
+    {
+        "url": "github.com",
+        "risk_score": 0,
+        "severity": "Low",
+        "scan_time": "15-07-2026 22:44:02"
+    },
+    {
+        "url": "google.com",
+        "risk_score": 5,
+        "severity": "Low",
+        "scan_time": "16-07-2026 12:02:41"
+    },
+    {
+        "url": "facebook.com",
+        "risk_score": 20,
+        "severity": "Low",
+        "scan_time": "17-07-2026 00:38:58"
+    },
+    {
+        "url": "softwizz.in",
+        "risk_score": 20,
+        "severity": "Low",
+        "scan_time": "17-07-2026 00:39:48"
+    },
+    {
+        "url": "spheres.framer.website",
+        "risk_score": 30,
+        "severity": "Low",
+        "scan_time": "19-07-2026 18:21:12"
+    },
+    {
+        "url": "http://example.com",
+        "risk_score": 10,
+        "severity": "Low",
+        "scan_time": "19-07-2026 19:54:21"
+    },
+    {
+        "url": "google.com/update-wallet/",
+        "risk_score": 10,
+        "severity": "Low",
+        "scan_time": "19-07-2026 19:56:23"
+    },
+    {
+        "url": "go0gle.com",
+        "risk_score": 55,
+        "severity": "Medium",
+        "scan_time": "19-07-2026 21:21:30"
+    },
+    {
+        "url": "g00gle.com",
+        "risk_score": 55,
+        "severity": "Medium",
+        "scan_time": "20-07-2026 10:36:33"
+    }
+]
